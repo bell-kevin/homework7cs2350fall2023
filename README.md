@@ -1,5 +1,10 @@
 # 
 
+![p](https://github.com/bell-kevin/homework7cs2350fall2023/blob/main/Screenshot%20from%202023-10-25%2021-22-38.png)
+
+![p](https://github.com/bell-kevin/homework7cs2350fall2023/blob/main/Screenshot%20from%202023-10-25%2021-23-07.png)
+
+![p](https://github.com/bell-kevin/homework7cs2350fall2023/blob/main/Screenshot%20from%202023-10-25%2021-23-32.png)
 
 == We're Using GitHub Under Protest ==
 
